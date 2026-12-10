@@ -24,8 +24,11 @@ Open to Data / ML & AI Engineering roles
 
 ### Projects
 
-- **[Shotprint](https://github.com/juanma6610/ShotPrint)** — quantifies shot quality and builds metrics around it while keeping data private via federated learning. Master's thesis at KU Leuven, graded 18/20. 
+- **[Reading the Floor: Private League Wide Shot Quality Model](https://github.com/juanma6610/reading-floor-sloan)** — a calibrated, federated shot-quality model that quantifies shot quality and builds metrics around it while keeping each team's data private via federated learning. Master's thesis at KU Leuven (18/20). 🏀 **Abstract accepted at the MIT Sloan Sports Analytics Conference** (under review for an oral presentation).
 
+- **[KAIROS](https://github.com/juanma6610/kairos-shot-quality)** *(Analytics Cup submission)* — Working app [KairosLabs](https://kairoslabs.streamlit.app/) open-source library that standardizes the ingestion and processing of basketball tracking data and computes stats from it. Supports **SportVU** (NBA) and **SkillCorner OpenData**, with more providers to come as they're released. Study of how good looks are created and how to improve the performance of teams by maximizing their offensive shot quality and minimizing the opponents shot quality.
+
+- - **[Possession Decoder](https://github.com/juanma6610/nootropia-mtah2027)** — built for *More Than a Hack* (FC Barcelona × Metrica Sports): a two-pass Viterbi decoder with BiGRU networks that reconstructs tracking from degraded data. **Top 10 of 7,000+ participants**, advancing to the next phase of the challenge.
 
 - **[Duolingo memory engine](https://github.com/juanma6610/KUL-Hackaton2026)** — memory modeling that predicts recall probability to optimize study strategy.
 
@@ -40,6 +43,8 @@ Open to Data / ML & AI Engineering roles
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white)
 
 
