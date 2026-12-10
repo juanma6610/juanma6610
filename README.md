@@ -28,7 +28,7 @@ Open to Data / ML & AI Engineering roles
 
 - **[KAIROS](https://github.com/juanma6610/kairos-shot-quality)** *(Analytics Cup submission)* — Working app [KairosLabs](https://kairoslabs.streamlit.app/) open-source library that standardizes the ingestion and processing of basketball tracking data and computes stats from it. Supports **SportVU** (NBA) and **SkillCorner OpenData**, with more providers to come as they're released. Study of how good looks are created and how to improve the performance of teams by maximizing their offensive shot quality and minimizing the opponents shot quality.
 
-- - **[Possession Decoder](https://github.com/juanma6610/nootropia-mtah2027)** — built for *More Than a Hack* (FC Barcelona × Metrica Sports): a two-pass Viterbi decoder with BiGRU networks that reconstructs tracking from degraded data. **Top 10 of 7,000+ participants**, advancing to the next phase of the challenge.
+- **[Possession Decoder](https://github.com/juanma6610/nootropia-mtah2027)** — built for *More Than a Hack* (FC Barcelona × Metrica Sports): a two-pass Viterbi decoder with BiGRU networks that reconstructs tracking from degraded data. **Top 10 of 7,000+ participants**, advancing to the next phase of the challenge.
 
 - **[Duolingo memory engine](https://github.com/juanma6610/KUL-Hackaton2026)** — memory modeling that predicts recall probability to optimize study strategy.
 
